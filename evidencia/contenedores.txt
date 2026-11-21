@@ -1,0 +1,8 @@
+NAME                    IMAGE                                          COMMAND                  SERVICE   CREATED         STATUS                     PORTS
+laboratorio3-db-1       docker.io/library/postgres:16                  "postgres"               db        8 seconds ago   Up 7 seconds               0.0.0.0:5432->5432/tcp
+laboratorio3-init-1     docker.io/library/postgres:16                  "psql -v ON_ERROR_ST…"   init      8 seconds ago   Exited (0) 3 seconds ago   5432/tcp
+laboratorio3-worker-1   docker.io/library/laboratorio3-worker:latest   "python worker.py"       worker    8 seconds ago   Up 3 seconds               
+laboratorio3-worker-2   docker.io/library/laboratorio3-worker:latest   "python worker.py"       worker    8 seconds ago   Up 3 seconds               
+laboratorio3-worker-3   docker.io/library/laboratorio3-worker:latest   "python worker.py"       worker    8 seconds ago   Up 3 seconds               
+laboratorio3-worker-4   docker.io/library/laboratorio3-worker:latest   "python worker.py"       worker    8 seconds ago   Up 3 seconds               
+laboratorio3-worker-5   docker.io/library/laboratorio3-worker:latest   "python worker.py"       worker    8 seconds ago   Up 3 seconds               

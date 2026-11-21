@@ -1,0 +1,9 @@
+# Archivo generado en cada ejecución (la copia queda en evidencia/)
+shared/*
+!shared/.gitkeep
+
+# Notas personales de trabajo y enunciado
+notas.md
+*.pdf
+
+__pycache__/
