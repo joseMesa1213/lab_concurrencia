@@ -1,410 +1,410 @@
-worker-5  | 23:17:24.924 [ca62e6d1f907] iniciado
-worker-5  | 23:17:24.936 [ca62e6d1f907] tomó input 1
-worker-1  | 23:17:24.988 [86a7bb8cd7fd] iniciado
-worker-1  | 23:17:25.001 [86a7bb8cd7fd] tomó input 2
-worker-3  | 23:17:25.085 [b153048c4a14] iniciado
-worker-3  | 23:17:25.098 [b153048c4a14] tomó input 3
-worker-4  | 23:17:25.132 [8303e66b77f4] iniciado
-worker-4  | 23:17:25.147 [8303e66b77f4] tomó input 4
-worker-2  | 23:17:25.199 [2d01825ef247] iniciado
-worker-2  | 23:17:25.214 [2d01825ef247] tomó input 5
-worker-3  | 23:17:25.473 [b153048c4a14] guardó input 3 -> result 1
-worker-3  | 23:17:25.475 [b153048c4a14] tomó input 6
-worker-4  | 23:17:25.617 [8303e66b77f4] guardó input 4 -> result 2
-worker-4  | 23:17:25.620 [8303e66b77f4] tomó input 7
-worker-1  | 23:17:25.623 [86a7bb8cd7fd] guardó input 2 -> result 3
-worker-1  | 23:17:25.624 [86a7bb8cd7fd] tomó input 8
-worker-5  | 23:17:25.641 [ca62e6d1f907] guardó input 1 -> result 4
-worker-5  | 23:17:25.643 [ca62e6d1f907] tomó input 9
-worker-2  | 23:17:25.682 [2d01825ef247] guardó input 5 -> result 5
-worker-2  | 23:17:25.685 [2d01825ef247] tomó input 10
-worker-5  | 23:17:25.960 [ca62e6d1f907] guardó input 9 -> result 6
-worker-5  | 23:17:25.961 [ca62e6d1f907] tomó input 11
-worker-2  | 23:17:26.098 [2d01825ef247] guardó input 10 -> result 7
-worker-2  | 23:17:26.100 [2d01825ef247] tomó input 12
-worker-1  | 23:17:26.196 [86a7bb8cd7fd] guardó input 8 -> result 8
-worker-1  | 23:17:26.199 [86a7bb8cd7fd] tomó input 13
-worker-3  | 23:17:26.246 [b153048c4a14] guardó input 6 -> result 9
-worker-3  | 23:17:26.248 [b153048c4a14] tomó input 14
-worker-4  | 23:17:26.264 [8303e66b77f4] guardó input 7 -> result 10
-worker-4  | 23:17:26.266 [8303e66b77f4] tomó input 15
-worker-1  | 23:17:26.485 [86a7bb8cd7fd] guardó input 13 -> result 11
-worker-1  | 23:17:26.487 [86a7bb8cd7fd] tomó input 16
-worker-4  | 23:17:26.591 [8303e66b77f4] guardó input 15 -> result 12
-worker-4  | 23:17:26.593 [8303e66b77f4] tomó input 17
-worker-2  | 23:17:26.702 [2d01825ef247] guardó input 12 -> result 13
-worker-2  | 23:17:26.703 [2d01825ef247] tomó input 18
-worker-3  | 23:17:26.808 [b153048c4a14] guardó input 14 -> result 14
-worker-3  | 23:17:26.810 [b153048c4a14] tomó input 19
-worker-5  | 23:17:26.942 [ca62e6d1f907] guardó input 11 -> result 15
-worker-5  | 23:17:26.945 [ca62e6d1f907] tomó input 20
-worker-4  | 23:17:27.147 [8303e66b77f4] guardó input 17 -> result 16
-worker-4  | 23:17:27.150 [8303e66b77f4] tomó input 21
-worker-2  | 23:17:27.294 [2d01825ef247] guardó input 18 -> result 17
-worker-2  | 23:17:27.297 [2d01825ef247] tomó input 22
-worker-3  | 23:17:27.330 [b153048c4a14] guardó input 19 -> result 18
-worker-3  | 23:17:27.332 [b153048c4a14] tomó input 23
-worker-1  | 23:17:27.400 [86a7bb8cd7fd] guardó input 16 -> result 19
-worker-1  | 23:17:27.402 [86a7bb8cd7fd] tomó input 24
-worker-4  | 23:17:27.416 [8303e66b77f4] guardó input 21 -> result 20
-worker-4  | 23:17:27.420 [8303e66b77f4] tomó input 25
-worker-5  | 23:17:27.448 [ca62e6d1f907] guardó input 20 -> result 21
-worker-5  | 23:17:27.451 [ca62e6d1f907] tomó input 26
-worker-2  | 23:17:27.559 [2d01825ef247] guardó input 22 -> result 22
-worker-2  | 23:17:27.562 [2d01825ef247] tomó input 27
-worker-3  | 23:17:28.001 [b153048c4a14] guardó input 23 -> result 23
-worker-3  | 23:17:28.006 [b153048c4a14] tomó input 28
-worker-3  | 23:17:28.236 [b153048c4a14] guardó input 28 -> result 24
-worker-3  | 23:17:28.237 [b153048c4a14] tomó input 29
-worker-5  | 23:17:28.239 [ca62e6d1f907] guardó input 26 -> result 25
-worker-5  | 23:17:28.241 [ca62e6d1f907] tomó input 30
-worker-1  | 23:17:28.367 [86a7bb8cd7fd] guardó input 24 -> result 26
-worker-1  | 23:17:28.369 [86a7bb8cd7fd] tomó input 31
-worker-4  | 23:17:28.394 [8303e66b77f4] guardó input 25 -> result 27
-worker-4  | 23:17:28.397 [8303e66b77f4] tomó input 32
-worker-2  | 23:17:28.550 [2d01825ef247] guardó input 27 -> result 28
-worker-2  | 23:17:28.553 [2d01825ef247] tomó input 33
-worker-1  | 23:17:28.716 [86a7bb8cd7fd] guardó input 31 -> result 29
-worker-1  | 23:17:28.719 [86a7bb8cd7fd] tomó input 34
-worker-5  | 23:17:28.853 [ca62e6d1f907] guardó input 30 -> result 30
-worker-5  | 23:17:28.856 [ca62e6d1f907] tomó input 35
-worker-4  | 23:17:28.982 [8303e66b77f4] guardó input 32 -> result 31
-worker-4  | 23:17:28.986 [8303e66b77f4] tomó input 36
-worker-3  | 23:17:29.183 [b153048c4a14] guardó input 29 -> result 32
-worker-3  | 23:17:29.186 [b153048c4a14] tomó input 37
-worker-2  | 23:17:29.214 [2d01825ef247] guardó input 33 -> result 33
-worker-2  | 23:17:29.217 [2d01825ef247] tomó input 38
-worker-1  | 23:17:29.282 [86a7bb8cd7fd] guardó input 34 -> result 34
-worker-1  | 23:17:29.285 [86a7bb8cd7fd] tomó input 39
-worker-4  | 23:17:29.351 [8303e66b77f4] guardó input 36 -> result 35
-worker-4  | 23:17:29.353 [8303e66b77f4] tomó input 40
-worker-5  | 23:17:29.675 [ca62e6d1f907] guardó input 35 -> result 36
-worker-5  | 23:17:29.677 [ca62e6d1f907] tomó input 41
-worker-2  | 23:17:29.942 [2d01825ef247] guardó input 38 -> result 37
-worker-2  | 23:17:29.945 [2d01825ef247] tomó input 42
-worker-3  | 23:17:30.106 [b153048c4a14] guardó input 37 -> result 38
-worker-3  | 23:17:30.109 [b153048c4a14] tomó input 43
-worker-1  | 23:17:30.121 [86a7bb8cd7fd] guardó input 39 -> result 39
-worker-1  | 23:17:30.124 [86a7bb8cd7fd] tomó input 44
-worker-4  | 23:17:30.229 [8303e66b77f4] guardó input 40 -> result 40
-worker-4  | 23:17:30.233 [8303e66b77f4] tomó input 45
-worker-5  | 23:17:30.397 [ca62e6d1f907] guardó input 41 -> result 41
-worker-5  | 23:17:30.399 [ca62e6d1f907] tomó input 46
-worker-2  | 23:17:30.408 [2d01825ef247] guardó input 42 -> result 42
-worker-2  | 23:17:30.410 [2d01825ef247] tomó input 47
-worker-1  | 23:17:30.616 [86a7bb8cd7fd] guardó input 44 -> result 43
-worker-2  | 23:17:30.618 [2d01825ef247] guardó input 47 -> result 44
-worker-1  | 23:17:30.619 [86a7bb8cd7fd] tomó input 48
-worker-2  | 23:17:30.620 [2d01825ef247] tomó input 49
-worker-1  | 23:17:30.958 [86a7bb8cd7fd] guardó input 48 -> result 45
-worker-1  | 23:17:30.961 [86a7bb8cd7fd] tomó input 50
-worker-4  | 23:17:31.031 [8303e66b77f4] guardó input 45 -> result 46
-worker-4  | 23:17:31.033 [8303e66b77f4] tomó input 51
-worker-2  | 23:17:31.037 [2d01825ef247] guardó input 49 -> result 47
-worker-2  | 23:17:31.039 [2d01825ef247] tomó input 52
-worker-3  | 23:17:31.057 [b153048c4a14] guardó input 43 -> result 48
-worker-3  | 23:17:31.061 [b153048c4a14] tomó input 53
-worker-5  | 23:17:31.180 [ca62e6d1f907] guardó input 46 -> result 49
-worker-5  | 23:17:31.183 [ca62e6d1f907] tomó input 54
-worker-2  | 23:17:31.591 [2d01825ef247] guardó input 52 -> result 50
-worker-2  | 23:17:31.594 [2d01825ef247] tomó input 55
-worker-1  | 23:17:31.618 [86a7bb8cd7fd] guardó input 50 -> result 51
-worker-1  | 23:17:31.620 [86a7bb8cd7fd] tomó input 56
-worker-3  | 23:17:31.938 [b153048c4a14] guardó input 53 -> result 52
-worker-3  | 23:17:31.942 [b153048c4a14] tomó input 57
-worker-4  | 23:17:31.948 [8303e66b77f4] guardó input 51 -> result 53
-worker-4  | 23:17:31.950 [8303e66b77f4] tomó input 58
-worker-1  | 23:17:32.114 [86a7bb8cd7fd] guardó input 56 -> result 54
-worker-5  | 23:17:32.117 [ca62e6d1f907] guardó input 54 -> result 55
-worker-1  | 23:17:32.118 [86a7bb8cd7fd] tomó input 59
-worker-5  | 23:17:32.119 [ca62e6d1f907] tomó input 60
-worker-2  | 23:17:32.206 [2d01825ef247] guardó input 55 -> result 56
-worker-2  | 23:17:32.208 [2d01825ef247] tomó input 61
-worker-3  | 23:17:32.270 [b153048c4a14] guardó input 57 -> result 57
-worker-3  | 23:17:32.273 [b153048c4a14] tomó input 62
-worker-4  | 23:17:32.321 [8303e66b77f4] guardó input 58 -> result 58
-worker-4  | 23:17:32.323 [8303e66b77f4] tomó input 63
-worker-1  | 23:17:32.337 [86a7bb8cd7fd] guardó input 59 -> result 59
-worker-1  | 23:17:32.340 [86a7bb8cd7fd] tomó input 64
-worker-2  | 23:17:32.572 [2d01825ef247] guardó input 61 -> result 60
-worker-2  | 23:17:32.574 [2d01825ef247] tomó input 65
-worker-5  | 23:17:32.645 [ca62e6d1f907] guardó input 60 -> result 61
-worker-3  | 23:17:32.648 [b153048c4a14] guardó input 62 -> result 62
-worker-5  | 23:17:32.648 [ca62e6d1f907] tomó input 66
-worker-3  | 23:17:32.650 [b153048c4a14] tomó input 67
-worker-1  | 23:17:32.692 [86a7bb8cd7fd] guardó input 64 -> result 63
-worker-1  | 23:17:32.695 [86a7bb8cd7fd] tomó input 68
-worker-4  | 23:17:32.814 [8303e66b77f4] guardó input 63 -> result 64
-worker-4  | 23:17:32.816 [8303e66b77f4] tomó input 69
-worker-1  | 23:17:33.284 [86a7bb8cd7fd] guardó input 68 -> result 65
-worker-1  | 23:17:33.286 [86a7bb8cd7fd] tomó input 70
-worker-2  | 23:17:33.305 [2d01825ef247] guardó input 65 -> result 66
-worker-2  | 23:17:33.308 [2d01825ef247] tomó input 71
-worker-3  | 23:17:33.425 [b153048c4a14] guardó input 67 -> result 67
-worker-3  | 23:17:33.428 [b153048c4a14] tomó input 72
-worker-5  | 23:17:33.463 [ca62e6d1f907] guardó input 66 -> result 68
-worker-5  | 23:17:33.466 [ca62e6d1f907] tomó input 73
-worker-3  | 23:17:33.680 [b153048c4a14] guardó input 72 -> result 69
-worker-3  | 23:17:33.683 [b153048c4a14] tomó input 74
-worker-4  | 23:17:33.757 [8303e66b77f4] guardó input 69 -> result 70
-worker-4  | 23:17:33.760 [8303e66b77f4] tomó input 75
-worker-5  | 23:17:33.889 [ca62e6d1f907] guardó input 73 -> result 71
-worker-5  | 23:17:33.892 [ca62e6d1f907] tomó input 76
-worker-1  | 23:17:33.896 [86a7bb8cd7fd] guardó input 70 -> result 72
-worker-1  | 23:17:33.898 [86a7bb8cd7fd] tomó input 77
-worker-3  | 23:17:33.990 [b153048c4a14] guardó input 74 -> result 73
-worker-3  | 23:17:33.993 [b153048c4a14] tomó input 78
-worker-2  | 23:17:34.034 [2d01825ef247] guardó input 71 -> result 74
-worker-2  | 23:17:34.036 [2d01825ef247] tomó input 79
-worker-1  | 23:17:34.115 [86a7bb8cd7fd] guardó input 77 -> result 75
-worker-1  | 23:17:34.117 [86a7bb8cd7fd] tomó input 80
-worker-3  | 23:17:34.213 [b153048c4a14] guardó input 78 -> result 76
-worker-3  | 23:17:34.215 [b153048c4a14] tomó input 81
-worker-1  | 23:17:34.536 [86a7bb8cd7fd] guardó input 80 -> result 77
-worker-1  | 23:17:34.539 [86a7bb8cd7fd] tomó input 82
-worker-4  | 23:17:34.569 [8303e66b77f4] guardó input 75 -> result 78
-worker-4  | 23:17:34.571 [8303e66b77f4] tomó input 83
-worker-5  | 23:17:34.781 [ca62e6d1f907] guardó input 76 -> result 79
-worker-5  | 23:17:34.783 [ca62e6d1f907] tomó input 84
-worker-3  | 23:17:34.833 [b153048c4a14] guardó input 81 -> result 80
-worker-3  | 23:17:34.835 [b153048c4a14] tomó input 85
-worker-1  | 23:17:34.972 [86a7bb8cd7fd] guardó input 82 -> result 81
-worker-1  | 23:17:34.974 [86a7bb8cd7fd] tomó input 86
-worker-2  | 23:17:35.028 [2d01825ef247] guardó input 79 -> result 82
-worker-2  | 23:17:35.031 [2d01825ef247] tomó input 87
-worker-3  | 23:17:35.240 [b153048c4a14] guardó input 85 -> result 83
-worker-3  | 23:17:35.243 [b153048c4a14] tomó input 88
-worker-4  | 23:17:35.311 [8303e66b77f4] guardó input 83 -> result 84
-worker-4  | 23:17:35.314 [8303e66b77f4] tomó input 89
-worker-4  | 23:17:35.736 [8303e66b77f4] guardó input 89 -> result 85
-worker-4  | 23:17:35.738 [8303e66b77f4] tomó input 90
-worker-5  | 23:17:35.767 [ca62e6d1f907] guardó input 84 -> result 86
-worker-5  | 23:17:35.769 [ca62e6d1f907] tomó input 91
-worker-2  | 23:17:35.880 [2d01825ef247] guardó input 87 -> result 87
-worker-2  | 23:17:35.882 [2d01825ef247] tomó input 92
-worker-1  | 23:17:35.977 [86a7bb8cd7fd] guardó input 86 -> result 88
-worker-1  | 23:17:35.981 [86a7bb8cd7fd] tomó input 93
-worker-2  | 23:17:36.107 [2d01825ef247] guardó input 92 -> result 90
-worker-2  | 23:17:36.108 [2d01825ef247] tomó input 94
-worker-3  | 23:17:36.108 [b153048c4a14] guardó input 88 -> result 89
-worker-3  | 23:17:36.109 [b153048c4a14] tomó input 95
-worker-5  | 23:17:36.228 [ca62e6d1f907] guardó input 91 -> result 91
-worker-5  | 23:17:36.232 [ca62e6d1f907] tomó input 96
-worker-4  | 23:17:36.272 [8303e66b77f4] guardó input 90 -> result 92
-worker-4  | 23:17:36.274 [8303e66b77f4] tomó input 97
-worker-3  | 23:17:36.566 [b153048c4a14] guardó input 95 -> result 93
-worker-3  | 23:17:36.569 [b153048c4a14] tomó input 98
-worker-2  | 23:17:36.677 [2d01825ef247] guardó input 94 -> result 94
-worker-2  | 23:17:36.680 [2d01825ef247] tomó input 99
-worker-1  | 23:17:36.771 [86a7bb8cd7fd] guardó input 93 -> result 95
-worker-1  | 23:17:36.774 [86a7bb8cd7fd] tomó input 100
-worker-3  | 23:17:36.849 [b153048c4a14] guardó input 98 -> result 96
-worker-3  | 23:17:36.852 [b153048c4a14] tomó input 101
-worker-5  | 23:17:36.867 [ca62e6d1f907] guardó input 96 -> result 97
-worker-5  | 23:17:36.870 [ca62e6d1f907] tomó input 102
-worker-4  | 23:17:37.072 [8303e66b77f4] guardó input 97 -> result 98
-worker-4  | 23:17:37.075 [8303e66b77f4] tomó input 103
-worker-1  | 23:17:37.167 [86a7bb8cd7fd] guardó input 100 -> result 99
-worker-1  | 23:17:37.170 [86a7bb8cd7fd] tomó input 104
-worker-2  | 23:17:37.342 [2d01825ef247] guardó input 99 -> result 100
-worker-2  | 23:17:37.345 [2d01825ef247] tomó input 105
-worker-4  | 23:17:37.405 [8303e66b77f4] guardó input 103 -> result 101
-worker-4  | 23:17:37.408 [8303e66b77f4] tomó input 106
-worker-1  | 23:17:37.489 [86a7bb8cd7fd] guardó input 104 -> result 102
-worker-1  | 23:17:37.492 [86a7bb8cd7fd] tomó input 107
-worker-3  | 23:17:37.590 [b153048c4a14] guardó input 101 -> result 103
-worker-3  | 23:17:37.593 [b153048c4a14] tomó input 108
-worker-5  | 23:17:37.825 [ca62e6d1f907] guardó input 102 -> result 104
-worker-5  | 23:17:37.828 [ca62e6d1f907] tomó input 109
-worker-1  | 23:17:38.090 [86a7bb8cd7fd] guardó input 107 -> result 105
-worker-1  | 23:17:38.093 [86a7bb8cd7fd] tomó input 110
-worker-4  | 23:17:38.143 [8303e66b77f4] guardó input 106 -> result 106
-worker-4  | 23:17:38.146 [8303e66b77f4] tomó input 111
-worker-5  | 23:17:38.188 [ca62e6d1f907] guardó input 109 -> result 107
-worker-5  | 23:17:38.191 [ca62e6d1f907] tomó input 112
-worker-2  | 23:17:38.336 [2d01825ef247] guardó input 105 -> result 108
-worker-2  | 23:17:38.338 [2d01825ef247] tomó input 113
-worker-3  | 23:17:38.393 [b153048c4a14] guardó input 108 -> result 109
-worker-3  | 23:17:38.397 [b153048c4a14] tomó input 114
-worker-5  | 23:17:38.497 [ca62e6d1f907] guardó input 112 -> result 110
-worker-5  | 23:17:38.498 [ca62e6d1f907] tomó input 115
-worker-1  | 23:17:38.501 [86a7bb8cd7fd] guardó input 110 -> result 111
-worker-1  | 23:17:38.502 [86a7bb8cd7fd] tomó input 116
-worker-4  | 23:17:38.526 [8303e66b77f4] guardó input 111 -> result 112
-worker-4  | 23:17:38.527 [8303e66b77f4] tomó input 117
-worker-2  | 23:17:38.611 [2d01825ef247] guardó input 113 -> result 113
-worker-2  | 23:17:38.614 [2d01825ef247] tomó input 118
-worker-4  | 23:17:38.774 [8303e66b77f4] guardó input 117 -> result 114
-worker-4  | 23:17:38.776 [8303e66b77f4] tomó input 119
-worker-1  | 23:17:38.789 [86a7bb8cd7fd] guardó input 116 -> result 115
-worker-1  | 23:17:38.791 [86a7bb8cd7fd] tomó input 120
-worker-5  | 23:17:39.020 [ca62e6d1f907] guardó input 115 -> result 116
-worker-5  | 23:17:39.022 [ca62e6d1f907] tomó input 121
-worker-3  | 23:17:39.278 [b153048c4a14] guardó input 114 -> result 117
-worker-3  | 23:17:39.281 [b153048c4a14] tomó input 122
-worker-2  | 23:17:39.344 [2d01825ef247] guardó input 118 -> result 118
-worker-2  | 23:17:39.346 [2d01825ef247] tomó input 123
-worker-1  | 23:17:39.616 [86a7bb8cd7fd] guardó input 120 -> result 119
-worker-1  | 23:17:39.619 [86a7bb8cd7fd] tomó input 124
-worker-2  | 23:17:39.622 [2d01825ef247] guardó input 123 -> result 120
-worker-2  | 23:17:39.623 [2d01825ef247] tomó input 125
-worker-4  | 23:17:39.740 [8303e66b77f4] guardó input 119 -> result 121
-worker-4  | 23:17:39.743 [8303e66b77f4] tomó input 126
-worker-3  | 23:17:39.777 [b153048c4a14] guardó input 122 -> result 122
-worker-3  | 23:17:39.779 [b153048c4a14] tomó input 127
-worker-5  | 23:17:39.884 [ca62e6d1f907] guardó input 121 -> result 123
-worker-5  | 23:17:39.887 [ca62e6d1f907] tomó input 128
-worker-1  | 23:17:40.192 [86a7bb8cd7fd] guardó input 124 -> result 124
-worker-1  | 23:17:40.195 [86a7bb8cd7fd] tomó input 129
-worker-2  | 23:17:40.206 [2d01825ef247] guardó input 125 -> result 125
-worker-2  | 23:17:40.208 [2d01825ef247] tomó input 130
-worker-4  | 23:17:40.331 [8303e66b77f4] guardó input 126 -> result 126
-worker-4  | 23:17:40.333 [8303e66b77f4] tomó input 131
-worker-5  | 23:17:40.449 [ca62e6d1f907] guardó input 128 -> result 127
-worker-5  | 23:17:40.452 [ca62e6d1f907] tomó input 132
-worker-3  | 23:17:40.459 [b153048c4a14] guardó input 127 -> result 128
-worker-3  | 23:17:40.461 [b153048c4a14] tomó input 133
-worker-2  | 23:17:40.496 [2d01825ef247] guardó input 130 -> result 129
-worker-2  | 23:17:40.499 [2d01825ef247] tomó input 134
-worker-4  | 23:17:40.660 [8303e66b77f4] guardó input 131 -> result 130
-worker-4  | 23:17:40.662 [8303e66b77f4] tomó input 135
-worker-5  | 23:17:41.025 [ca62e6d1f907] guardó input 132 -> result 131
-worker-5  | 23:17:41.028 [ca62e6d1f907] tomó input 136
-worker-1  | 23:17:41.095 [86a7bb8cd7fd] guardó input 129 -> result 132
-worker-1  | 23:17:41.098 [86a7bb8cd7fd] tomó input 137
-worker-2  | 23:17:41.187 [2d01825ef247] guardó input 134 -> result 133
-worker-3  | 23:17:41.188 [b153048c4a14] guardó input 133 -> result 134
-worker-2  | 23:17:41.190 [2d01825ef247] tomó input 138
-worker-3  | 23:17:41.190 [b153048c4a14] tomó input 139
-worker-1  | 23:17:41.330 [86a7bb8cd7fd] guardó input 137 -> result 135
-worker-1  | 23:17:41.333 [86a7bb8cd7fd] tomó input 140
-worker-4  | 23:17:41.476 [8303e66b77f4] guardó input 135 -> result 136
-worker-4  | 23:17:41.478 [8303e66b77f4] tomó input 141
-worker-2  | 23:17:41.637 [2d01825ef247] guardó input 138 -> result 137
-worker-2  | 23:17:41.639 [2d01825ef247] tomó input 142
-worker-5  | 23:17:41.839 [ca62e6d1f907] guardó input 136 -> result 138
-worker-5  | 23:17:41.842 [ca62e6d1f907] tomó input 143
-worker-1  | 23:17:42.157 [86a7bb8cd7fd] guardó input 140 -> result 139
-worker-1  | 23:17:42.159 [86a7bb8cd7fd] tomó input 144
-worker-3  | 23:17:42.172 [b153048c4a14] guardó input 139 -> result 140
-worker-3  | 23:17:42.175 [b153048c4a14] tomó input 145
-worker-4  | 23:17:42.201 [8303e66b77f4] guardó input 141 -> result 141
-worker-4  | 23:17:42.203 [8303e66b77f4] tomó input 146
-worker-5  | 23:17:42.349 [ca62e6d1f907] guardó input 143 -> result 142
-worker-5  | 23:17:42.352 [ca62e6d1f907] tomó input 147
-worker-2  | 23:17:42.466 [2d01825ef247] guardó input 142 -> result 143
-worker-2  | 23:17:42.469 [2d01825ef247] tomó input 148
-worker-5  | 23:17:42.592 [ca62e6d1f907] guardó input 147 -> result 144
-worker-5  | 23:17:42.596 [ca62e6d1f907] tomó input 149
-worker-3  | 23:17:42.733 [b153048c4a14] guardó input 145 -> result 145
-worker-3  | 23:17:42.736 [b153048c4a14] tomó input 150
-worker-5  | 23:17:42.825 [ca62e6d1f907] guardó input 149 -> result 146
-worker-5  | 23:17:42.827 [ca62e6d1f907] tomó input 151
-worker-4  | 23:17:42.874 [8303e66b77f4] guardó input 146 -> result 147
-worker-4  | 23:17:42.876 [8303e66b77f4] tomó input 152
-worker-2  | 23:17:43.012 [2d01825ef247] guardó input 148 -> result 148
-worker-2  | 23:17:43.015 [2d01825ef247] tomó input 153
-worker-1  | 23:17:43.112 [86a7bb8cd7fd] guardó input 144 -> result 149
-worker-1  | 23:17:43.114 [86a7bb8cd7fd] tomó input 154
-worker-5  | 23:17:43.280 [ca62e6d1f907] guardó input 151 -> result 150
-worker-5  | 23:17:43.283 [ca62e6d1f907] tomó input 155
-worker-4  | 23:17:43.623 [8303e66b77f4] guardó input 152 -> result 151
-worker-4  | 23:17:43.626 [8303e66b77f4] tomó input 156
-worker-3  | 23:17:43.712 [b153048c4a14] guardó input 150 -> result 152
-worker-3  | 23:17:43.715 [b153048c4a14] tomó input 157
-worker-2  | 23:17:43.800 [2d01825ef247] guardó input 153 -> result 153
-worker-2  | 23:17:43.803 [2d01825ef247] tomó input 158
-worker-1  | 23:17:43.848 [86a7bb8cd7fd] guardó input 154 -> result 154
-worker-1  | 23:17:43.849 [86a7bb8cd7fd] tomó input 159
-worker-4  | 23:17:43.852 [8303e66b77f4] guardó input 156 -> result 155
-worker-4  | 23:17:43.853 [8303e66b77f4] tomó input 160
-worker-1  | 23:17:44.108 [86a7bb8cd7fd] guardó input 159 -> result 156
-worker-1  | 23:17:44.110 [86a7bb8cd7fd] tomó input 161
-worker-3  | 23:17:44.245 [b153048c4a14] guardó input 157 -> result 157
-worker-3  | 23:17:44.248 [b153048c4a14] tomó input 162
-worker-5  | 23:17:44.284 [ca62e6d1f907] guardó input 155 -> result 158
-worker-5  | 23:17:44.287 [ca62e6d1f907] tomó input 163
-worker-2  | 23:17:44.527 [2d01825ef247] guardó input 158 -> result 159
-worker-2  | 23:17:44.530 [2d01825ef247] tomó input 164
-worker-1  | 23:17:44.574 [86a7bb8cd7fd] guardó input 161 -> result 160
-worker-1  | 23:17:44.577 [86a7bb8cd7fd] tomó input 165
-worker-4  | 23:17:44.791 [8303e66b77f4] guardó input 160 -> result 161
-worker-4  | 23:17:44.794 [8303e66b77f4] tomó input 166
-worker-3  | 23:17:44.941 [b153048c4a14] guardó input 162 -> result 162
-worker-3  | 23:17:44.943 [b153048c4a14] tomó input 167
-worker-5  | 23:17:45.090 [ca62e6d1f907] guardó input 163 -> result 163
-worker-5  | 23:17:45.093 [ca62e6d1f907] tomó input 168
-worker-1  | 23:17:45.209 [86a7bb8cd7fd] guardó input 165 -> result 164
-worker-3  | 23:17:45.210 [b153048c4a14] guardó input 167 -> result 165
-worker-1  | 23:17:45.211 [86a7bb8cd7fd] tomó input 169
-worker-3  | 23:17:45.212 [b153048c4a14] tomó input 170
-worker-2  | 23:17:45.244 [2d01825ef247] guardó input 164 -> result 166
-worker-2  | 23:17:45.247 [2d01825ef247] tomó input 171
-worker-1  | 23:17:45.499 [86a7bb8cd7fd] guardó input 169 -> result 167
-worker-1  | 23:17:45.501 [86a7bb8cd7fd] tomó input 172
-worker-4  | 23:17:45.557 [8303e66b77f4] guardó input 166 -> result 168
-worker-4  | 23:17:45.560 [8303e66b77f4] tomó input 173
-worker-5  | 23:17:45.654 [ca62e6d1f907] guardó input 168 -> result 169
-worker-5  | 23:17:45.656 [ca62e6d1f907] tomó input 174
-worker-1  | 23:17:45.820 [86a7bb8cd7fd] guardó input 172 -> result 170
-worker-1  | 23:17:45.824 [86a7bb8cd7fd] tomó input 175
-worker-3  | 23:17:45.827 [b153048c4a14] guardó input 170 -> result 171
-worker-3  | 23:17:45.829 [b153048c4a14] tomó input 176
-worker-2  | 23:17:45.901 [2d01825ef247] guardó input 171 -> result 172
-worker-2  | 23:17:45.904 [2d01825ef247] tomó input 177
-worker-4  | 23:17:46.239 [8303e66b77f4] guardó input 173 -> result 173
-worker-4  | 23:17:46.242 [8303e66b77f4] tomó input 178
-worker-1  | 23:17:46.300 [86a7bb8cd7fd] guardó input 175 -> result 174
-worker-1  | 23:17:46.303 [86a7bb8cd7fd] tomó input 179
-worker-2  | 23:17:46.425 [2d01825ef247] guardó input 177 -> result 175
-worker-2  | 23:17:46.428 [2d01825ef247] tomó input 180
-worker-5  | 23:17:46.514 [ca62e6d1f907] guardó input 174 -> result 176
-worker-5  | 23:17:46.517 [ca62e6d1f907] tomó input 181
-worker-1  | 23:17:46.570 [86a7bb8cd7fd] guardó input 179 -> result 177
-worker-1  | 23:17:46.573 [86a7bb8cd7fd] tomó input 182
-worker-3  | 23:17:46.597 [b153048c4a14] guardó input 176 -> result 178
-worker-3  | 23:17:46.600 [b153048c4a14] tomó input 183
-worker-2  | 23:17:46.861 [2d01825ef247] guardó input 180 -> result 179
-worker-2  | 23:17:46.864 [2d01825ef247] tomó input 184
-worker-4  | 23:17:46.907 [8303e66b77f4] guardó input 178 -> result 180
-worker-4  | 23:17:46.909 [8303e66b77f4] tomó input 185
-worker-1  | 23:17:46.945 [86a7bb8cd7fd] guardó input 182 -> result 181
-worker-1  | 23:17:46.948 [86a7bb8cd7fd] tomó input 186
-worker-4  | 23:17:47.117 [8303e66b77f4] guardó input 185 -> result 182
-worker-4  | 23:17:47.120 [8303e66b77f4] tomó input 187
-worker-3  | 23:17:47.251 [b153048c4a14] guardó input 183 -> result 183
-worker-3  | 23:17:47.254 [b153048c4a14] tomó input 188
-worker-1  | 23:17:47.324 [86a7bb8cd7fd] guardó input 186 -> result 184
-worker-5  | 23:17:47.325 [ca62e6d1f907] guardó input 181 -> result 185
-worker-1  | 23:17:47.326 [86a7bb8cd7fd] tomó input 189
-worker-5  | 23:17:47.327 [ca62e6d1f907] tomó input 190
-worker-2  | 23:17:47.448 [2d01825ef247] guardó input 184 -> result 186
-worker-2  | 23:17:47.450 [2d01825ef247] tomó input 191
-worker-3  | 23:17:47.781 [b153048c4a14] guardó input 188 -> result 187
-worker-3  | 23:17:47.784 [b153048c4a14] tomó input 192
-worker-1  | 23:17:47.912 [86a7bb8cd7fd] guardó input 189 -> result 188
-worker-1  | 23:17:47.915 [86a7bb8cd7fd] tomó input 193
-worker-4  | 23:17:48.009 [8303e66b77f4] guardó input 187 -> result 189
-worker-4  | 23:17:48.011 [8303e66b77f4] tomó input 194
-worker-3  | 23:17:48.101 [b153048c4a14] guardó input 192 -> result 190
-worker-3  | 23:17:48.103 [b153048c4a14] tomó input 195
-worker-5  | 23:17:48.176 [ca62e6d1f907] guardó input 190 -> result 191
-worker-5  | 23:17:48.178 [ca62e6d1f907] tomó input 196
-worker-2  | 23:17:48.393 [2d01825ef247] guardó input 191 -> result 192
-worker-2  | 23:17:48.396 [2d01825ef247] tomó input 197
-worker-1  | 23:17:48.435 [86a7bb8cd7fd] guardó input 193 -> result 193
-worker-1  | 23:17:48.438 [86a7bb8cd7fd] tomó input 198
-worker-4  | 23:17:48.755 [8303e66b77f4] guardó input 194 -> result 194
-worker-4  | 23:17:48.757 [8303e66b77f4] tomó input 199
-worker-3  | 23:17:48.836 [b153048c4a14] guardó input 195 -> result 195
-worker-3  | 23:17:48.839 [b153048c4a14] tomó input 200
-worker-4  | 23:17:49.053 [8303e66b77f4] guardó input 199 -> result 196
-worker-4  | 23:17:49.054 [8303e66b77f4] sin tareas pendientes. Total procesadas: 39
-worker-5  | 23:17:49.055 [ca62e6d1f907] guardó input 196 -> result 197
-worker-5  | 23:17:49.056 [ca62e6d1f907] sin tareas pendientes. Total procesadas: 36
-worker-3  | 23:17:49.067 [b153048c4a14] guardó input 200 -> result 198
-worker-3  | 23:17:49.068 [b153048c4a14] sin tareas pendientes. Total procesadas: 40
-worker-1  | 23:17:49.106 [86a7bb8cd7fd] guardó input 198 -> result 199
-worker-1  | 23:17:49.107 [86a7bb8cd7fd] sin tareas pendientes. Total procesadas: 45
-worker-2  | 23:17:49.235 [2d01825ef247] guardó input 197 -> result 200
-worker-2  | 23:17:49.235 [2d01825ef247] sin tareas pendientes. Total procesadas: 40
+worker-3  | 00:05:31.232 [13755bacb5dd] iniciado
+worker-3  | 00:05:31.249 [13755bacb5dd] tomó input 1
+worker-5  | 00:05:31.286 [a355c0dda647] iniciado
+worker-5  | 00:05:31.302 [a355c0dda647] tomó input 2
+worker-4  | 00:05:31.360 [365236d1b368] iniciado
+worker-4  | 00:05:31.379 [365236d1b368] tomó input 3
+worker-1  | 00:05:31.414 [472e808aa732] iniciado
+worker-1  | 00:05:31.430 [472e808aa732] tomó input 4
+worker-2  | 00:05:31.493 [e3935c2ba9a6] iniciado
+worker-2  | 00:05:31.510 [e3935c2ba9a6] tomó input 5
+worker-5  | 00:05:31.633 [a355c0dda647] guardó input 2 -> result 1
+worker-5  | 00:05:31.636 [a355c0dda647] tomó input 6
+worker-3  | 00:05:31.736 [13755bacb5dd] guardó input 1 -> result 2
+worker-3  | 00:05:31.738 [13755bacb5dd] tomó input 7
+worker-4  | 00:05:31.763 [365236d1b368] guardó input 3 -> result 3
+worker-4  | 00:05:31.764 [365236d1b368] tomó input 8
+worker-3  | 00:05:32.051 [13755bacb5dd] guardó input 7 -> result 4
+worker-3  | 00:05:32.054 [13755bacb5dd] tomó input 9
+worker-1  | 00:05:32.096 [472e808aa732] guardó input 4 -> result 5
+worker-1  | 00:05:32.098 [472e808aa732] tomó input 10
+worker-4  | 00:05:32.223 [365236d1b368] guardó input 8 -> result 6
+worker-4  | 00:05:32.226 [365236d1b368] tomó input 11
+worker-2  | 00:05:32.391 [e3935c2ba9a6] guardó input 5 -> result 7
+worker-2  | 00:05:32.393 [e3935c2ba9a6] tomó input 12
+worker-1  | 00:05:32.456 [472e808aa732] guardó input 10 -> result 8
+worker-1  | 00:05:32.458 [472e808aa732] tomó input 13
+worker-3  | 00:05:32.563 [13755bacb5dd] guardó input 9 -> result 9
+worker-3  | 00:05:32.565 [13755bacb5dd] tomó input 14
+worker-5  | 00:05:32.621 [a355c0dda647] guardó input 6 -> result 10
+worker-5  | 00:05:32.623 [a355c0dda647] tomó input 15
+worker-4  | 00:05:32.727 [365236d1b368] guardó input 11 -> result 11
+worker-4  | 00:05:32.731 [365236d1b368] tomó input 16
+worker-3  | 00:05:33.127 [13755bacb5dd] guardó input 14 -> result 12
+worker-3  | 00:05:33.131 [13755bacb5dd] tomó input 17
+worker-1  | 00:05:33.155 [472e808aa732] guardó input 13 -> result 13
+worker-1  | 00:05:33.158 [472e808aa732] tomó input 18
+worker-2  | 00:05:33.364 [e3935c2ba9a6] guardó input 12 -> result 14
+worker-2  | 00:05:33.368 [e3935c2ba9a6] tomó input 19
+worker-3  | 00:05:33.386 [13755bacb5dd] guardó input 17 -> result 15
+worker-3  | 00:05:33.389 [13755bacb5dd] tomó input 20
+worker-5  | 00:05:33.411 [a355c0dda647] guardó input 15 -> result 16
+worker-5  | 00:05:33.414 [a355c0dda647] tomó input 21
+worker-4  | 00:05:33.591 [365236d1b368] guardó input 16 -> result 17
+worker-4  | 00:05:33.594 [365236d1b368] tomó input 22
+worker-2  | 00:05:33.657 [e3935c2ba9a6] guardó input 19 -> result 18
+worker-2  | 00:05:33.660 [e3935c2ba9a6] tomó input 23
+worker-1  | 00:05:33.679 [472e808aa732] guardó input 18 -> result 19
+worker-1  | 00:05:33.682 [472e808aa732] tomó input 24
+worker-3  | 00:05:33.749 [13755bacb5dd] guardó input 20 -> result 20
+worker-3  | 00:05:33.753 [13755bacb5dd] tomó input 25
+worker-5  | 00:05:33.885 [a355c0dda647] guardó input 21 -> result 21
+worker-5  | 00:05:33.888 [a355c0dda647] tomó input 26
+worker-1  | 00:05:34.117 [472e808aa732] guardó input 24 -> result 22
+worker-1  | 00:05:34.121 [472e808aa732] tomó input 27
+worker-2  | 00:05:34.332 [e3935c2ba9a6] guardó input 23 -> result 23
+worker-2  | 00:05:34.334 [e3935c2ba9a6] tomó input 28
+worker-4  | 00:05:34.420 [365236d1b368] guardó input 22 -> result 24
+worker-4  | 00:05:34.422 [365236d1b368] tomó input 29
+worker-1  | 00:05:34.502 [472e808aa732] guardó input 27 -> result 25
+worker-1  | 00:05:34.505 [472e808aa732] tomó input 30
+worker-3  | 00:05:34.601 [13755bacb5dd] guardó input 25 -> result 26
+worker-3  | 00:05:34.604 [13755bacb5dd] tomó input 31
+worker-4  | 00:05:34.705 [365236d1b368] guardó input 29 -> result 27
+worker-4  | 00:05:34.708 [365236d1b368] tomó input 32
+worker-5  | 00:05:34.800 [a355c0dda647] guardó input 26 -> result 28
+worker-5  | 00:05:34.802 [a355c0dda647] tomó input 33
+worker-1  | 00:05:34.905 [472e808aa732] guardó input 30 -> result 29
+worker-1  | 00:05:34.909 [472e808aa732] tomó input 34
+worker-2  | 00:05:34.968 [e3935c2ba9a6] guardó input 28 -> result 30
+worker-2  | 00:05:34.972 [e3935c2ba9a6] tomó input 35
+worker-3  | 00:05:35.099 [13755bacb5dd] guardó input 31 -> result 31
+worker-3  | 00:05:35.103 [13755bacb5dd] tomó input 36
+worker-1  | 00:05:35.249 [472e808aa732] guardó input 34 -> result 32
+worker-1  | 00:05:35.252 [472e808aa732] tomó input 37
+worker-2  | 00:05:35.314 [e3935c2ba9a6] guardó input 35 -> result 33
+worker-2  | 00:05:35.317 [e3935c2ba9a6] tomó input 38
+worker-3  | 00:05:35.392 [13755bacb5dd] guardó input 36 -> result 34
+worker-3  | 00:05:35.396 [13755bacb5dd] tomó input 39
+worker-4  | 00:05:35.545 [365236d1b368] guardó input 32 -> result 35
+worker-4  | 00:05:35.548 [365236d1b368] tomó input 40
+worker-1  | 00:05:35.644 [472e808aa732] guardó input 37 -> result 36
+worker-1  | 00:05:35.647 [472e808aa732] tomó input 41
+worker-5  | 00:05:35.694 [a355c0dda647] guardó input 33 -> result 37
+worker-5  | 00:05:35.698 [a355c0dda647] tomó input 42
+worker-4  | 00:05:35.805 [365236d1b368] guardó input 40 -> result 38
+worker-4  | 00:05:35.808 [365236d1b368] tomó input 43
+worker-2  | 00:05:35.931 [e3935c2ba9a6] guardó input 38 -> result 39
+worker-2  | 00:05:35.934 [e3935c2ba9a6] tomó input 44
+worker-1  | 00:05:36.125 [472e808aa732] guardó input 41 -> result 40
+worker-1  | 00:05:36.128 [472e808aa732] tomó input 45
+worker-5  | 00:05:36.150 [a355c0dda647] guardó input 42 -> result 41
+worker-5  | 00:05:36.153 [a355c0dda647] tomó input 46
+worker-3  | 00:05:36.248 [13755bacb5dd] guardó input 39 -> result 42
+worker-3  | 00:05:36.251 [13755bacb5dd] tomó input 47
+worker-5  | 00:05:36.511 [a355c0dda647] guardó input 46 -> result 43
+worker-5  | 00:05:36.514 [a355c0dda647] tomó input 48
+worker-2  | 00:05:36.534 [e3935c2ba9a6] guardó input 44 -> result 44
+worker-2  | 00:05:36.537 [e3935c2ba9a6] tomó input 49
+worker-3  | 00:05:36.670 [13755bacb5dd] guardó input 47 -> result 45
+worker-3  | 00:05:36.673 [13755bacb5dd] tomó input 50
+worker-4  | 00:05:36.735 [365236d1b368] guardó input 43 -> result 46
+worker-4  | 00:05:36.739 [365236d1b368] tomó input 51
+worker-3  | 00:05:36.936 [13755bacb5dd] guardó input 50 -> result 47
+worker-3  | 00:05:36.938 [13755bacb5dd] tomó input 52
+worker-1  | 00:05:37.125 [472e808aa732] guardó input 45 -> result 48
+worker-1  | 00:05:37.127 [472e808aa732] tomó input 53
+worker-2  | 00:05:37.298 [e3935c2ba9a6] guardó input 49 -> result 50
+worker-5  | 00:05:37.299 [a355c0dda647] guardó input 48 -> result 49
+worker-2  | 00:05:37.301 [e3935c2ba9a6] tomó input 54
+worker-5  | 00:05:37.302 [a355c0dda647] tomó input 55
+worker-1  | 00:05:37.366 [472e808aa732] guardó input 53 -> result 51
+worker-1  | 00:05:37.369 [472e808aa732] tomó input 56
+worker-4  | 00:05:37.738 [365236d1b368] guardó input 51 -> result 52
+worker-4  | 00:05:37.739 [365236d1b368] tomó input 57
+worker-5  | 00:05:37.760 [a355c0dda647] guardó input 55 -> result 53
+worker-5  | 00:05:37.761 [a355c0dda647] tomó input 58
+worker-2  | 00:05:37.883 [e3935c2ba9a6] guardó input 54 -> result 54
+worker-2  | 00:05:37.884 [e3935c2ba9a6] tomó input 59
+worker-3  | 00:05:37.891 [13755bacb5dd] guardó input 52 -> result 55
+worker-3  | 00:05:37.892 [13755bacb5dd] tomó input 60
+worker-3  | 00:05:38.125 [13755bacb5dd] guardó input 60 -> result 56
+worker-3  | 00:05:38.127 [13755bacb5dd] tomó input 61
+worker-5  | 00:05:38.230 [a355c0dda647] guardó input 58 -> result 57
+worker-5  | 00:05:38.232 [a355c0dda647] tomó input 62
+worker-1  | 00:05:38.263 [472e808aa732] guardó input 56 -> result 58
+worker-1  | 00:05:38.264 [472e808aa732] tomó input 63
+worker-1  | 00:05:38.488 [472e808aa732] guardó input 63 -> result 59
+worker-1  | 00:05:38.490 [472e808aa732] tomó input 64
+worker-4  | 00:05:38.588 [365236d1b368] guardó input 57 -> result 60
+worker-4  | 00:05:38.590 [365236d1b368] tomó input 65
+worker-3  | 00:05:38.625 [13755bacb5dd] guardó input 61 -> result 61
+worker-3  | 00:05:38.628 [13755bacb5dd] tomó input 66
+worker-5  | 00:05:38.645 [a355c0dda647] guardó input 62 -> result 62
+worker-5  | 00:05:38.647 [a355c0dda647] tomó input 67
+worker-2  | 00:05:38.690 [e3935c2ba9a6] guardó input 59 -> result 63
+worker-2  | 00:05:38.692 [e3935c2ba9a6] tomó input 68
+worker-4  | 00:05:38.815 [365236d1b368] guardó input 65 -> result 64
+worker-4  | 00:05:38.816 [365236d1b368] tomó input 69
+worker-5  | 00:05:38.891 [a355c0dda647] guardó input 67 -> result 65
+worker-5  | 00:05:38.892 [a355c0dda647] tomó input 70
+worker-2  | 00:05:38.991 [e3935c2ba9a6] guardó input 68 -> result 66
+worker-2  | 00:05:38.994 [e3935c2ba9a6] tomó input 71
+worker-3  | 00:05:39.184 [13755bacb5dd] guardó input 66 -> result 67
+worker-3  | 00:05:39.185 [13755bacb5dd] tomó input 72
+worker-4  | 00:05:39.194 [365236d1b368] guardó input 69 -> result 68
+worker-4  | 00:05:39.196 [365236d1b368] tomó input 73
+worker-1  | 00:05:39.305 [472e808aa732] guardó input 64 -> result 69
+worker-1  | 00:05:39.309 [472e808aa732] tomó input 74
+worker-4  | 00:05:39.636 [365236d1b368] guardó input 73 -> result 70
+worker-4  | 00:05:39.638 [365236d1b368] tomó input 75
+worker-5  | 00:05:39.845 [a355c0dda647] guardó input 70 -> result 71
+worker-5  | 00:05:39.849 [a355c0dda647] tomó input 76
+worker-1  | 00:05:39.851 [472e808aa732] guardó input 74 -> result 72
+worker-1  | 00:05:39.852 [472e808aa732] tomó input 77
+worker-4  | 00:05:39.894 [365236d1b368] guardó input 75 -> result 73
+worker-4  | 00:05:39.897 [365236d1b368] tomó input 78
+worker-3  | 00:05:39.911 [13755bacb5dd] guardó input 72 -> result 74
+worker-3  | 00:05:39.913 [13755bacb5dd] tomó input 79
+worker-2  | 00:05:39.985 [e3935c2ba9a6] guardó input 71 -> result 75
+worker-2  | 00:05:39.987 [e3935c2ba9a6] tomó input 80
+worker-4  | 00:05:40.387 [365236d1b368] guardó input 78 -> result 76
+worker-4  | 00:05:40.390 [365236d1b368] tomó input 81
+worker-2  | 00:05:40.413 [e3935c2ba9a6] guardó input 80 -> result 77
+worker-2  | 00:05:40.415 [e3935c2ba9a6] tomó input 82
+worker-3  | 00:05:40.455 [13755bacb5dd] guardó input 79 -> result 78
+worker-3  | 00:05:40.457 [13755bacb5dd] tomó input 83
+worker-1  | 00:05:40.560 [472e808aa732] guardó input 77 -> result 79
+worker-1  | 00:05:40.562 [472e808aa732] tomó input 84
+worker-4  | 00:05:40.616 [365236d1b368] guardó input 81 -> result 80
+worker-4  | 00:05:40.617 [365236d1b368] tomó input 85
+worker-5  | 00:05:40.647 [a355c0dda647] guardó input 76 -> result 81
+worker-5  | 00:05:40.649 [a355c0dda647] tomó input 86
+worker-2  | 00:05:40.749 [e3935c2ba9a6] guardó input 82 -> result 82
+worker-2  | 00:05:40.751 [e3935c2ba9a6] tomó input 87
+worker-5  | 00:05:40.874 [a355c0dda647] guardó input 86 -> result 83
+worker-5  | 00:05:40.876 [a355c0dda647] tomó input 88
+worker-1  | 00:05:41.066 [472e808aa732] guardó input 84 -> result 84
+worker-1  | 00:05:41.068 [472e808aa732] tomó input 89
+worker-2  | 00:05:41.085 [e3935c2ba9a6] guardó input 87 -> result 85
+worker-2  | 00:05:41.087 [e3935c2ba9a6] tomó input 90
+worker-4  | 00:05:41.134 [365236d1b368] guardó input 85 -> result 86
+worker-4  | 00:05:41.136 [365236d1b368] tomó input 91
+worker-3  | 00:05:41.207 [13755bacb5dd] guardó input 83 -> result 87
+worker-3  | 00:05:41.208 [13755bacb5dd] tomó input 92
+worker-5  | 00:05:41.269 [a355c0dda647] guardó input 88 -> result 88
+worker-5  | 00:05:41.271 [a355c0dda647] tomó input 93
+worker-2  | 00:05:41.439 [e3935c2ba9a6] guardó input 90 -> result 89
+worker-2  | 00:05:41.441 [e3935c2ba9a6] tomó input 94
+worker-4  | 00:05:41.625 [365236d1b368] guardó input 91 -> result 90
+worker-4  | 00:05:41.628 [365236d1b368] tomó input 95
+worker-5  | 00:05:41.966 [a355c0dda647] guardó input 93 -> result 91
+worker-5  | 00:05:41.967 [a355c0dda647] tomó input 96
+worker-1  | 00:05:42.033 [472e808aa732] guardó input 89 -> result 92
+worker-1  | 00:05:42.034 [472e808aa732] tomó input 97
+worker-3  | 00:05:42.100 [13755bacb5dd] guardó input 92 -> result 93
+worker-3  | 00:05:42.101 [13755bacb5dd] tomó input 98
+worker-2  | 00:05:42.318 [e3935c2ba9a6] guardó input 94 -> result 94
+worker-2  | 00:05:42.320 [e3935c2ba9a6] tomó input 99
+worker-5  | 00:05:42.433 [a355c0dda647] guardó input 96 -> result 95
+worker-5  | 00:05:42.436 [a355c0dda647] tomó input 100
+worker-3  | 00:05:42.498 [13755bacb5dd] guardó input 98 -> result 96
+worker-3  | 00:05:42.501 [13755bacb5dd] tomó input 101
+worker-4  | 00:05:42.528 [365236d1b368] guardó input 95 -> result 97
+worker-4  | 00:05:42.531 [365236d1b368] tomó input 102
+worker-1  | 00:05:42.533 [472e808aa732] guardó input 97 -> result 98
+worker-1  | 00:05:42.535 [472e808aa732] tomó input 103
+worker-2  | 00:05:42.629 [e3935c2ba9a6] guardó input 99 -> result 99
+worker-2  | 00:05:42.631 [e3935c2ba9a6] tomó input 104
+worker-3  | 00:05:43.022 [13755bacb5dd] guardó input 101 -> result 100
+worker-3  | 00:05:43.024 [13755bacb5dd] tomó input 105
+worker-2  | 00:05:43.084 [e3935c2ba9a6] guardó input 104 -> result 101
+worker-2  | 00:05:43.085 [e3935c2ba9a6] tomó input 106
+worker-4  | 00:05:43.103 [365236d1b368] guardó input 102 -> result 102
+worker-4  | 00:05:43.104 [365236d1b368] tomó input 107
+worker-1  | 00:05:43.363 [472e808aa732] guardó input 103 -> result 103
+worker-1  | 00:05:43.367 [472e808aa732] tomó input 108
+worker-5  | 00:05:43.427 [a355c0dda647] guardó input 100 -> result 104
+worker-5  | 00:05:43.430 [a355c0dda647] tomó input 109
+worker-4  | 00:05:43.488 [365236d1b368] guardó input 107 -> result 105
+worker-4  | 00:05:43.490 [365236d1b368] tomó input 110
+worker-3  | 00:05:43.562 [13755bacb5dd] guardó input 105 -> result 106
+worker-3  | 00:05:43.565 [13755bacb5dd] tomó input 111
+worker-4  | 00:05:43.763 [365236d1b368] guardó input 110 -> result 107
+worker-4  | 00:05:43.766 [365236d1b368] tomó input 112
+worker-5  | 00:05:43.882 [a355c0dda647] guardó input 109 -> result 108
+worker-5  | 00:05:43.885 [a355c0dda647] tomó input 113
+worker-2  | 00:05:43.914 [e3935c2ba9a6] guardó input 106 -> result 109
+worker-2  | 00:05:43.917 [e3935c2ba9a6] tomó input 114
+worker-1  | 00:05:44.122 [472e808aa732] guardó input 108 -> result 110
+worker-1  | 00:05:44.125 [472e808aa732] tomó input 115
+worker-5  | 00:05:44.171 [a355c0dda647] guardó input 113 -> result 111
+worker-5  | 00:05:44.172 [a355c0dda647] tomó input 116
+worker-4  | 00:05:44.420 [365236d1b368] guardó input 112 -> result 112
+worker-4  | 00:05:44.423 [365236d1b368] tomó input 117
+worker-5  | 00:05:44.497 [a355c0dda647] guardó input 116 -> result 113
+worker-5  | 00:05:44.500 [a355c0dda647] tomó input 118
+worker-3  | 00:05:44.528 [13755bacb5dd] guardó input 111 -> result 114
+worker-3  | 00:05:44.531 [13755bacb5dd] tomó input 119
+worker-2  | 00:05:44.878 [e3935c2ba9a6] guardó input 114 -> result 115
+worker-2  | 00:05:44.882 [e3935c2ba9a6] tomó input 120
+worker-1  | 00:05:44.954 [472e808aa732] guardó input 115 -> result 116
+worker-1  | 00:05:44.955 [472e808aa732] tomó input 121
+worker-4  | 00:05:45.166 [365236d1b368] guardó input 117 -> result 117
+worker-4  | 00:05:45.169 [365236d1b368] tomó input 122
+worker-3  | 00:05:45.209 [13755bacb5dd] guardó input 119 -> result 118
+worker-3  | 00:05:45.213 [13755bacb5dd] tomó input 123
+worker-1  | 00:05:45.226 [472e808aa732] guardó input 121 -> result 119
+worker-1  | 00:05:45.229 [472e808aa732] tomó input 124
+worker-2  | 00:05:45.287 [e3935c2ba9a6] guardó input 120 -> result 120
+worker-2  | 00:05:45.290 [e3935c2ba9a6] tomó input 125
+worker-5  | 00:05:45.361 [a355c0dda647] guardó input 118 -> result 121
+worker-5  | 00:05:45.363 [a355c0dda647] tomó input 126
+worker-4  | 00:05:45.390 [365236d1b368] guardó input 122 -> result 122
+worker-4  | 00:05:45.393 [365236d1b368] tomó input 127
+worker-3  | 00:05:45.455 [13755bacb5dd] guardó input 123 -> result 123
+worker-3  | 00:05:45.458 [13755bacb5dd] tomó input 128
+worker-4  | 00:05:45.888 [365236d1b368] guardó input 127 -> result 124
+worker-4  | 00:05:45.890 [365236d1b368] tomó input 129
+worker-5  | 00:05:45.924 [a355c0dda647] guardó input 126 -> result 125
+worker-5  | 00:05:45.927 [a355c0dda647] tomó input 130
+worker-2  | 00:05:45.996 [e3935c2ba9a6] guardó input 125 -> result 126
+worker-2  | 00:05:45.998 [e3935c2ba9a6] tomó input 131
+worker-3  | 00:05:46.064 [13755bacb5dd] guardó input 128 -> result 127
+worker-3  | 00:05:46.067 [13755bacb5dd] tomó input 132
+worker-5  | 00:05:46.141 [a355c0dda647] guardó input 130 -> result 128
+worker-5  | 00:05:46.144 [a355c0dda647] tomó input 133
+worker-1  | 00:05:46.162 [472e808aa732] guardó input 124 -> result 129
+worker-1  | 00:05:46.165 [472e808aa732] tomó input 134
+worker-4  | 00:05:46.378 [365236d1b368] guardó input 129 -> result 130
+worker-4  | 00:05:46.381 [365236d1b368] tomó input 135
+worker-1  | 00:05:46.673 [472e808aa732] guardó input 134 -> result 131
+worker-1  | 00:05:46.675 [472e808aa732] tomó input 136
+worker-3  | 00:05:46.788 [13755bacb5dd] guardó input 132 -> result 132
+worker-3  | 00:05:46.791 [13755bacb5dd] tomó input 137
+worker-2  | 00:05:46.896 [e3935c2ba9a6] guardó input 131 -> result 133
+worker-2  | 00:05:46.899 [e3935c2ba9a6] tomó input 138
+worker-5  | 00:05:46.982 [a355c0dda647] guardó input 133 -> result 134
+worker-5  | 00:05:46.985 [a355c0dda647] tomó input 139
+worker-3  | 00:05:47.141 [13755bacb5dd] guardó input 137 -> result 135
+worker-3  | 00:05:47.145 [13755bacb5dd] tomó input 140
+worker-4  | 00:05:47.171 [365236d1b368] guardó input 135 -> result 136
+worker-4  | 00:05:47.174 [365236d1b368] tomó input 141
+worker-1  | 00:05:47.212 [472e808aa732] guardó input 136 -> result 137
+worker-1  | 00:05:47.215 [472e808aa732] tomó input 142
+worker-2  | 00:05:47.647 [e3935c2ba9a6] guardó input 138 -> result 138
+worker-2  | 00:05:47.650 [e3935c2ba9a6] tomó input 143
+worker-5  | 00:05:47.856 [a355c0dda647] guardó input 139 -> result 139
+worker-4  | 00:05:47.858 [365236d1b368] guardó input 141 -> result 140
+worker-4  | 00:05:47.860 [365236d1b368] tomó input 145
+worker-5  | 00:05:47.860 [a355c0dda647] tomó input 144
+worker-1  | 00:05:48.089 [472e808aa732] guardó input 142 -> result 141
+worker-1  | 00:05:48.091 [472e808aa732] tomó input 146
+worker-3  | 00:05:48.133 [13755bacb5dd] guardó input 140 -> result 142
+worker-3  | 00:05:48.135 [13755bacb5dd] tomó input 147
+worker-5  | 00:05:48.190 [a355c0dda647] guardó input 144 -> result 143
+worker-5  | 00:05:48.193 [a355c0dda647] tomó input 148
+worker-3  | 00:05:48.433 [13755bacb5dd] guardó input 147 -> result 144
+worker-3  | 00:05:48.436 [13755bacb5dd] tomó input 149
+worker-2  | 00:05:48.554 [e3935c2ba9a6] guardó input 143 -> result 145
+worker-2  | 00:05:48.557 [e3935c2ba9a6] tomó input 150
+worker-4  | 00:05:48.776 [365236d1b368] guardó input 145 -> result 146
+worker-4  | 00:05:48.778 [365236d1b368] tomó input 151
+worker-3  | 00:05:48.964 [13755bacb5dd] guardó input 149 -> result 148
+worker-1  | 00:05:48.966 [472e808aa732] guardó input 146 -> result 147
+worker-3  | 00:05:48.967 [13755bacb5dd] tomó input 152
+worker-1  | 00:05:48.968 [472e808aa732] tomó input 153
+worker-5  | 00:05:49.078 [a355c0dda647] guardó input 148 -> result 149
+worker-5  | 00:05:49.081 [a355c0dda647] tomó input 154
+worker-2  | 00:05:49.138 [e3935c2ba9a6] guardó input 150 -> result 150
+worker-2  | 00:05:49.141 [e3935c2ba9a6] tomó input 155
+worker-1  | 00:05:49.348 [472e808aa732] guardó input 153 -> result 151
+worker-1  | 00:05:49.350 [472e808aa732] tomó input 156
+worker-4  | 00:05:49.434 [365236d1b368] guardó input 151 -> result 152
+worker-4  | 00:05:49.436 [365236d1b368] tomó input 157
+worker-3  | 00:05:49.751 [13755bacb5dd] guardó input 152 -> result 153
+worker-3  | 00:05:49.754 [13755bacb5dd] tomó input 158
+worker-5  | 00:05:49.806 [a355c0dda647] guardó input 154 -> result 154
+worker-5  | 00:05:49.808 [a355c0dda647] tomó input 159
+worker-2  | 00:05:49.868 [e3935c2ba9a6] guardó input 155 -> result 155
+worker-2  | 00:05:49.871 [e3935c2ba9a6] tomó input 160
+worker-4  | 00:05:50.040 [365236d1b368] guardó input 157 -> result 156
+worker-4  | 00:05:50.043 [365236d1b368] tomó input 161
+worker-3  | 00:05:50.173 [13755bacb5dd] guardó input 158 -> result 157
+worker-3  | 00:05:50.175 [13755bacb5dd] tomó input 162
+worker-1  | 00:05:50.334 [472e808aa732] guardó input 156 -> result 158
+worker-1  | 00:05:50.336 [472e808aa732] tomó input 163
+worker-3  | 00:05:50.470 [13755bacb5dd] guardó input 162 -> result 159
+worker-3  | 00:05:50.473 [13755bacb5dd] tomó input 164
+worker-5  | 00:05:50.516 [a355c0dda647] guardó input 159 -> result 160
+worker-5  | 00:05:50.518 [a355c0dda647] tomó input 165
+worker-2  | 00:05:50.843 [e3935c2ba9a6] guardó input 160 -> result 161
+worker-2  | 00:05:50.846 [e3935c2ba9a6] tomó input 166
+worker-4  | 00:05:50.923 [365236d1b368] guardó input 161 -> result 162
+worker-4  | 00:05:50.927 [365236d1b368] tomó input 167
+worker-5  | 00:05:51.162 [a355c0dda647] guardó input 165 -> result 163
+worker-5  | 00:05:51.165 [a355c0dda647] tomó input 168
+worker-1  | 00:05:51.276 [472e808aa732] guardó input 163 -> result 164
+worker-1  | 00:05:51.279 [472e808aa732] tomó input 169
+worker-3  | 00:05:51.425 [13755bacb5dd] guardó input 164 -> result 165
+worker-3  | 00:05:51.427 [13755bacb5dd] tomó input 170
+worker-4  | 00:05:51.597 [365236d1b368] guardó input 167 -> result 166
+worker-4  | 00:05:51.599 [365236d1b368] tomó input 171
+worker-2  | 00:05:51.674 [e3935c2ba9a6] guardó input 166 -> result 167
+worker-2  | 00:05:51.676 [e3935c2ba9a6] tomó input 172
+worker-5  | 00:05:51.769 [a355c0dda647] guardó input 168 -> result 168
+worker-5  | 00:05:51.771 [a355c0dda647] tomó input 173
+worker-1  | 00:05:52.105 [472e808aa732] guardó input 169 -> result 169
+worker-1  | 00:05:52.106 [472e808aa732] tomó input 174
+worker-3  | 00:05:52.108 [13755bacb5dd] guardó input 170 -> result 170
+worker-3  | 00:05:52.110 [13755bacb5dd] tomó input 175
+worker-1  | 00:05:52.491 [472e808aa732] guardó input 174 -> result 171
+worker-4  | 00:05:52.493 [365236d1b368] guardó input 171 -> result 172
+worker-1  | 00:05:52.494 [472e808aa732] tomó input 176
+worker-4  | 00:05:52.496 [365236d1b368] tomó input 177
+worker-2  | 00:05:52.559 [e3935c2ba9a6] guardó input 172 -> result 173
+worker-2  | 00:05:52.561 [e3935c2ba9a6] tomó input 178
+worker-5  | 00:05:52.718 [a355c0dda647] guardó input 173 -> result 174
+worker-5  | 00:05:52.721 [a355c0dda647] tomó input 179
+worker-1  | 00:05:52.783 [472e808aa732] guardó input 176 -> result 175
+worker-1  | 00:05:52.786 [472e808aa732] tomó input 180
+worker-3  | 00:05:52.833 [13755bacb5dd] guardó input 175 -> result 176
+worker-3  | 00:05:52.836 [13755bacb5dd] tomó input 181
+worker-4  | 00:05:52.982 [365236d1b368] guardó input 177 -> result 177
+worker-4  | 00:05:52.985 [365236d1b368] tomó input 182
+worker-1  | 00:05:53.083 [472e808aa732] guardó input 180 -> result 178
+worker-1  | 00:05:53.086 [472e808aa732] tomó input 183
+worker-5  | 00:05:53.328 [a355c0dda647] guardó input 179 -> result 179
+worker-5  | 00:05:53.331 [a355c0dda647] tomó input 184
+worker-2  | 00:05:53.427 [e3935c2ba9a6] guardó input 178 -> result 180
+worker-2  | 00:05:53.429 [e3935c2ba9a6] tomó input 185
+worker-1  | 00:05:53.666 [472e808aa732] guardó input 183 -> result 181
+worker-1  | 00:05:53.669 [472e808aa732] tomó input 186
+worker-3  | 00:05:53.763 [13755bacb5dd] guardó input 181 -> result 182
+worker-3  | 00:05:53.765 [13755bacb5dd] tomó input 187
+worker-4  | 00:05:53.788 [365236d1b368] guardó input 182 -> result 183
+worker-4  | 00:05:53.790 [365236d1b368] tomó input 188
+worker-5  | 00:05:54.316 [a355c0dda647] guardó input 184 -> result 184
+worker-5  | 00:05:54.318 [a355c0dda647] tomó input 189
+worker-1  | 00:05:54.344 [472e808aa732] guardó input 186 -> result 185
+worker-1  | 00:05:54.347 [472e808aa732] tomó input 190
+worker-3  | 00:05:54.374 [13755bacb5dd] guardó input 187 -> result 186
+worker-3  | 00:05:54.377 [13755bacb5dd] tomó input 191
+worker-2  | 00:05:54.384 [e3935c2ba9a6] guardó input 185 -> result 187
+worker-2  | 00:05:54.387 [e3935c2ba9a6] tomó input 192
+worker-3  | 00:05:54.643 [13755bacb5dd] guardó input 191 -> result 188
+worker-3  | 00:05:54.645 [13755bacb5dd] tomó input 193
+worker-4  | 00:05:54.649 [365236d1b368] guardó input 188 -> result 189
+worker-4  | 00:05:54.651 [365236d1b368] tomó input 194
+worker-2  | 00:05:54.685 [e3935c2ba9a6] guardó input 192 -> result 190
+worker-2  | 00:05:54.687 [e3935c2ba9a6] tomó input 195
+worker-3  | 00:05:54.943 [13755bacb5dd] guardó input 193 -> result 191
+worker-5  | 00:05:54.944 [a355c0dda647] guardó input 189 -> result 192
+worker-3  | 00:05:54.945 [13755bacb5dd] tomó input 196
+worker-5  | 00:05:54.945 [a355c0dda647] tomó input 197
+worker-1  | 00:05:55.252 [472e808aa732] guardó input 190 -> result 193
+worker-1  | 00:05:55.254 [472e808aa732] tomó input 198
+worker-3  | 00:05:55.357 [13755bacb5dd] guardó input 196 -> result 194
+worker-3  | 00:05:55.358 [13755bacb5dd] tomó input 199
+worker-4  | 00:05:55.405 [365236d1b368] guardó input 194 -> result 195
+worker-4  | 00:05:55.406 [365236d1b368] tomó input 200
+worker-2  | 00:05:55.448 [e3935c2ba9a6] guardó input 195 -> result 196
+worker-2  | 00:05:55.449 [e3935c2ba9a6] sin tareas pendientes. Total procesadas: 36
+worker-1  | 00:05:55.503 [472e808aa732] guardó input 198 -> result 197
+worker-1  | 00:05:55.503 [472e808aa732] sin tareas pendientes. Total procesadas: 40
+worker-3  | 00:05:55.601 [13755bacb5dd] guardó input 199 -> result 198
+worker-3  | 00:05:55.601 [13755bacb5dd] sin tareas pendientes. Total procesadas: 44
+worker-4  | 00:05:55.919 [365236d1b368] guardó input 200 -> result 199
+worker-4  | 00:05:55.920 [365236d1b368] sin tareas pendientes. Total procesadas: 41
+worker-5  | 00:05:55.921 [a355c0dda647] guardó input 197 -> result 200
+worker-5  | 00:05:55.922 [a355c0dda647] sin tareas pendientes. Total procesadas: 39

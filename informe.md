@@ -86,7 +86,7 @@ No hay un coordinador central ni una asignación fija de rangos por worker. Cada
 - **Balanceo automático:** un worker que termina rápido toma más tareas.
 - **Escalabilidad:** agregar workers no requiere cambiar el código.
 
-En la ejecución con 200 tareas el reparto quedó así: **40, 39, 45, 40 y 36** tareas por worker (ver sección 7).
+En la ejecución con 200 tareas el reparto quedó así: **44, 41, 40, 39 y 36** tareas por worker (ver sección 7).
 
 ---
 
@@ -198,7 +198,7 @@ La ejecución se hizo con `./evidencia.sh`, con **5 workers y 200 tareas**. Los 
 ```
 NAME                    SERVICE   STATUS
 laboratorio3-db-1       db        Up 7 seconds
-laboratorio3-init-1     init      Exited (0) 3 seconds ago
+laboratorio3-init-1     init      Exited (0) 4 seconds ago
 laboratorio3-worker-1   worker    Up 3 seconds
 laboratorio3-worker-2   worker    Up 3 seconds
 laboratorio3-worker-3   worker    Up 3 seconds
@@ -208,9 +208,15 @@ laboratorio3-worker-5   worker    Up 3 seconds
 
 `init` ya terminó correctamente y los 5 workers están en ejecución al mismo tiempo.
 
-_[Captura: `docker compose ps` durante la ejecución]_
+**`docker compose ps` durante la ejecución:** los 5 workers en `Up` al mismo tiempo.
 
-_[Captura: `docker stats` durante la ejecución]_
+![docker compose ps](evidencia/docker_ps.png)
+
+**`docker stats` durante la ejecución:** los 5 workers consumen CPU y red a la vez. El `NET I/O` de ~11–13 kB en cada uno es su tráfico con la BD. `db` tiene la mayor carga porque atiende a los 5, y es el único contenedor que escribe a disco (`BLOCK I/O`).
+
+![docker stats](evidencia/docker_stats.png)
+
+Los IDs de contenedor de esta captura (`13755bacb5dd`, `a355c0dda647`, …) son los mismos que aparecen en la columna `worker_identifier` de la BD (sección 7.3), porque cada worker se identifica con su hostname.
 
 ### 7.2 Integridad de los datos
 
@@ -230,11 +236,11 @@ _[Captura: `docker stats` durante la ejecución]_
 
 | Worker | Tareas procesadas | Primera inserción | Última inserción |
 |---|---|---|---|
-| `2d01825ef247` | 40 | 23:17:25.678 | 23:17:49.234 |
-| `8303e66b77f4` | 39 | 23:17:25.612 | 23:17:49.048 |
-| `86a7bb8cd7fd` | 45 | 23:17:25.621 | 23:17:49.103 |
-| `b153048c4a14` | 40 | 23:17:25.468 | 23:17:49.065 |
-| `ca62e6d1f907` | 36 | 23:17:25.638 | 23:17:49.053 |
+| `13755bacb5dd` | 44 | 00:05:31.731 | 00:05:55.599 |
+| `365236d1b368` | 41 | 00:05:31.759 | 00:05:55.914 |
+| `472e808aa732` | 40 | 00:05:32.092 | 00:05:55.501 |
+| `a355c0dda647` | 39 | 00:05:31.627 | 00:05:55.920 |
+| `e3935c2ba9a6` | 36 | 00:05:32.386 | 00:05:55.446 |
 
 Los cinco workers trabajaron **en paralelo durante los mismos ~24 segundos**: sus intervalos de actividad se superponen casi por completo.
 
@@ -243,44 +249,48 @@ Los cinco workers trabajaron **en paralelo durante los mismos ~24 segundos**: su
 ```
  id | input_id | worker_identifier |            date
 ----+----------+-------------------+----------------------------
-  1 |        3 | b153048c4a14      | 2026-11-21 23:17:25.467642
-  2 |        4 | 8303e66b77f4      | 2026-11-21 23:17:25.612009
-  3 |        2 | 86a7bb8cd7fd      | 2026-11-21 23:17:25.6206
-  4 |        1 | ca62e6d1f907      | 2026-11-21 23:17:25.638209
-  5 |        5 | 2d01825ef247      | 2026-11-21 23:17:25.678185
-  6 |        9 | ca62e6d1f907      | 2026-11-21 23:17:25.955647
-  7 |       10 | 2d01825ef247      | 2026-11-21 23:17:26.094086
+  1 |        2 | a355c0dda647      | 2026-11-22 00:05:31.627017
+  2 |        1 | 13755bacb5dd      | 2026-11-22 00:05:31.731057
+  3 |        3 | 365236d1b368      | 2026-11-22 00:05:31.759307
+  4 |        7 | 13755bacb5dd      | 2026-11-22 00:05:32.046528
+  5 |        4 | 472e808aa732      | 2026-11-22 00:05:32.091526
+  6 |        8 | 365236d1b368      | 2026-11-22 00:05:32.219015
+  7 |        5 | e3935c2ba9a6      | 2026-11-22 00:05:32.38607
 ```
 
-Los ids consecutivos de `result` pertenecen a **workers distintos**, y el orden de inserción **no coincide** con el orden de `input_id`. El primer resultado guardado fue el de la tarea 3, no el de la tarea 1. Esto muestra que las escrituras fueron realmente concurrentes y que el orden lo decidió la ejecución, no el código.
+Los ids consecutivos de `result` pertenecen a **workers distintos**, y el orden de inserción **no coincide** con el orden de `input_id`. El primer resultado guardado fue el de la tarea 2, no el de la tarea 1, y la tarea 7 se guardó antes que la 4. Esto muestra que las escrituras fueron realmente concurrentes y que el orden lo decidió la ejecución, no el código.
 
 ### 7.5 Logs concurrentes
 
 ([evidencia/logs_workers.txt](evidencia/logs_workers.txt))
 
 ```
-worker-2  | 23:17:25.214 [2d01825ef247] tomó input 5
-worker-3  | 23:17:25.473 [b153048c4a14] guardó input 3 -> result 1
-worker-3  | 23:17:25.475 [b153048c4a14] tomó input 6
-worker-4  | 23:17:25.617 [8303e66b77f4] guardó input 4 -> result 2
-worker-4  | 23:17:25.620 [8303e66b77f4] tomó input 7
-worker-1  | 23:17:25.623 [86a7bb8cd7fd] guardó input 2 -> result 3
-worker-1  | 23:17:25.624 [86a7bb8cd7fd] tomó input 8
-worker-5  | 23:17:25.641 [ca62e6d1f907] guardó input 1 -> result 4
+worker-2  | 00:05:31.510 [e3935c2ba9a6] tomó input 5
+worker-5  | 00:05:31.633 [a355c0dda647] guardó input 2 -> result 1
+worker-5  | 00:05:31.636 [a355c0dda647] tomó input 6
+worker-3  | 00:05:31.736 [13755bacb5dd] guardó input 1 -> result 2
+worker-3  | 00:05:31.738 [13755bacb5dd] tomó input 7
+worker-4  | 00:05:31.763 [365236d1b368] guardó input 3 -> result 3
+worker-4  | 00:05:31.764 [365236d1b368] tomó input 8
+worker-3  | 00:05:32.051 [13755bacb5dd] guardó input 7 -> result 4
 ```
+
+Los cinco workers arrancaron dentro de 0,26 s (de 00:05:31.232 a 00:05:31.493), y cada uno tomó una tarea distinta (inputs 1 a 5).
 
 ### 7.6 Archivo compartido protegido con `flock`
 
 ([evidencia/results.log](evidencia/results.log))
 
 ```
-23:17:25.472 | worker=b153048c4a14 | input=3 | result_id=1 | TAREA 3 [f29acbe3]
-23:17:25.617 | worker=8303e66b77f4 | input=4 | result_id=2 | TAREA 4 [e1f0330f]
-23:17:25.622 | worker=86a7bb8cd7fd | input=2 | result_id=3 | TAREA 2 [b328ddfb]
-23:17:25.641 | worker=ca62e6d1f907 | input=1 | result_id=4 | TAREA 1 [072e777e]
+00:05:31.633 | worker=a355c0dda647 | input=2 | result_id=1 | TAREA 2 [b328ddfb]
+00:05:31.735 | worker=13755bacb5dd | input=1 | result_id=2 | TAREA 1 [072e777e]
+00:05:31.762 | worker=365236d1b368 | input=3 | result_id=3 | TAREA 3 [f29acbe3]
+...
+00:05:37.298 | worker=e3935c2ba9a6 | input=49 | result_id=50 | TAREA 49 [023527ec]
+00:05:37.299 | worker=a355c0dda647 | input=48 | result_id=49 | TAREA 48 [6338dfc1]
 ```
 
-Hay escrituras separadas por apenas 5 ms (líneas 2 y 3) y aun así ninguna línea quedó mezclada ni cortada.
+Las últimas dos líneas fueron escritas por dos workers con **1 ms de diferencia**, y aun así ninguna quedó mezclada ni cortada. Además, el `result_id` 50 aparece **antes** que el 49: el worker `a355c0dda647` insertó primero en la BD (por eso recibió el 49), pero `e3935c2ba9a6` obtuvo antes el `flock`. Esto confirma que las dos secciones críticas son independientes, y que el orden lo define la ejecución concurrente: no hay un turno fijo.
 
 ---
 
