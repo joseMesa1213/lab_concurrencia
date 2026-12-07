@@ -1,7 +1,7 @@
 # Informe técnico — Concurrencia con contenedores
 
 **Asignatura:** Sistemas Operativos · **Laboratorio 3**
-**Autor:** Jose David Mesa Roldan · **Fecha:** 21 de noviembre de 2026
+**Autor:** Jose David Mesa Roldan · Carlos Alberto Forero · **Fecha:** 21 de noviembre de 2026
 
 ---
 
@@ -301,10 +301,7 @@ Las últimas dos líneas fueron escritas por dos workers con **1 ms de diferenci
 | `psql: error: /init.sql: Permission denied` en el contenedor `init` | **SELinux** (Fedora) impide que los contenedores lean archivos del host que no tienen la etiqueta adecuada | Se agregó la opción `:z` a los volúmenes (`./db/init.sql:/init.sql:ro,z`), que reetiqueta el archivo para uso de contenedores |
 | `docker compose up` no terminaba después de que los workers acababan | El servicio `db` sigue en ejecución, y Compose espera mientras haya algún servicio activo | En el script se usa `docker compose up -d` + `docker compose wait worker` |
 | `results.log` acumulaba líneas de ejecuciones anteriores | `init.sql` reinicia la BD en cada corrida, pero el archivo del volumen persiste | `evidencia.sh` vacía el archivo antes de cada ejecución |
-| Error en el SQL del enunciado (`'pedning'`) | Error tipográfico | Se usó `'pending'` y se añadió un `CHECK` sobre `status` para detectar errores de este tipo |
 | La primera prueba duraba ~6 s, muy poco para tomar capturas | Solo había 50 tareas | Se subió a 200 tareas (~25 s de ejecución) |
-| El IDE marcaba un error de sintaxis en `generate_series(...) AS n` | El linter SQL del editor es genérico, no específico de PostgreSQL | Falsa alarma: PostgreSQL ejecuta la sentencia sin problemas |
-
 ---
 
 ## 9. Conclusiones
